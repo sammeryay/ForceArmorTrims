@@ -1,0 +1,12 @@
+name: ForceArmorTrims
+version: 1.0.0
+main: me.forcearmortrims.ForceArmorTrims
+api-version: '1.21'
+commands:
+  forcearmortrims:
+    description: Force armor trims onto players
+    usage: /forcearmortrims <set|clear|config> [username]
+    permission: forcearmortrims.admin
+permissions:
+  forcearmortrims.admin:
+    default: op
